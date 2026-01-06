@@ -1,0 +1,18 @@
+﻿@model learn_mvc.Models.Student
+
+<h2>Add Student</h2>
+
+<form asp-action="Create" method="post">
+    <label>Name</label><br />
+    <input asp-for="Name" /><br /><br />
+
+    <label>Age</label><br />
+    <input asp-for="Age" /><br /><br />
+
+    <label>Department</label><br />
+    <input asp-for="Department" /><br /><br />
+
+    <button type="submit">Save</button>
+</form>
+
+<a asp-action="Index">Back</a>
